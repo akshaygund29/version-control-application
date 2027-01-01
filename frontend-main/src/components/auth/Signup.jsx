@@ -22,7 +22,7 @@ const Signup = () => {
 
     try {
       setLoading(true);
-      const res = await axios.post("https://version-control-application.onrender.com", {
+      const res = await axios.post("https://version-control-application.onrender.com/signup", {
         email: email,
         password: password,
         username: username,
@@ -112,7 +112,7 @@ const Signup = () => {
 
         <div className="pass-box">
           <p>
-            Already have an account? <Link to="/auth">Login</Link>
+            Already have an account? <Link to="/signup">Login</Link>
           </p>
         </div>
       </div>

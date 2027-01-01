@@ -26,7 +26,7 @@ const Login = () => {
 
     try {
       setLoading(true);
-      const res = await axios.post("https://version-control-application.onrender.com", {
+      const res = await axios.post("https://version-control-application.onrender.com/login", {
         email: email,
         password: password,
       });
@@ -98,7 +98,7 @@ const Login = () => {
         </div>
         <div className="pass-box">
           <p>
-            New to GitHub? <Link to="/signup">Create an account</Link>
+            New to GitHub? <Link to="/login">Create an account</Link>
           </p>
         </div>
       </div>
