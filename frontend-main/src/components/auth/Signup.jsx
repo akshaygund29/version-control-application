@@ -37,7 +37,7 @@ const Signup = () => {
       setCurrentUser(res.data.userId);
       setLoading(false);
 
-      window.location.href = "/auth";
+      window.location.href = "/";
     } catch (err) {
       console.log("Error:", err.response?.data);
       console.log("Status:", err.response?.status);
