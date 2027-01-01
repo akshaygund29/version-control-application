@@ -22,11 +22,14 @@ const Signup = () => {
 
     try {
       setLoading(true);
-      const res = await axios.post("https://version-control-application.onrender.com/signup", {
-        email: email,
-        password: password,
-        username: username,
-      });
+      const res = await axios.post(
+        "https://version-control-application.onrender.com/signup",
+        {
+          email: email,
+          password: password,
+          username: username,
+        },
+      );
 
       localStorage.setItem("token", res.data.token);
       localStorage.setItem("userId", res.data.userId);
@@ -34,7 +37,7 @@ const Signup = () => {
       setCurrentUser(res.data.userId);
       setLoading(false);
 
-      window.location.href = "/";
+      window.location.href = "/auth";
     } catch (err) {
       console.log("Error:", err.response?.data);
       console.log("Status:", err.response?.status);
