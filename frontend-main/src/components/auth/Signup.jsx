@@ -23,9 +23,9 @@ const Signup = () => {
     try {
       setLoading(true);
       const res = await axios.post("https://version-control-application.onrender.com", {
-        email: email,
-        password: password,
         username: username,
+        email: email,
+        password: password
       });
 
       localStorage.setItem("token", res.data.token);
