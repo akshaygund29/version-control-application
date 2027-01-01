@@ -22,7 +22,7 @@ const Signup = () => {
 
     try {
       setLoading(true);
-      const res = await axios.post("http://localhost:3000/signup", {
+      const res = await axios.post("https://version-control-application.onrender.com", {
         email: email,
         password: password,
         username: username,
