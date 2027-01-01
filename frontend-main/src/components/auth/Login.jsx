@@ -98,7 +98,7 @@ const Login = () => {
         </div>
         <div className="pass-box">
           <p>
-            New to GitHub? <Link to="/login">Create an account</Link>
+            New to GitHub? <Link to="/auth">Create an account</Link>
           </p>
         </div>
       </div>
